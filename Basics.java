@@ -3,7 +3,7 @@ import java.util.List;
 
 public class Basics {
     public static void main(String[] args) {
-        /* ###### 1. Primitive Types ###### */
+        /* ###### 1. Variables and Types ###### */
 
         // Integers:
 
@@ -66,18 +66,20 @@ public class Basics {
         }
 
         // Java does not have a strict equality operator (===).
+        // Primitives: use == to compare values
+        // Objects (like String): use .equals() to compare content
 
         /* ###### 3. Arrays and Lists ###### */
 
         // Array: fixed size, defined when created
         int[] numbers = {1, 2, 3, 4, 5};
 
-        // Creates an array with 5 positions, automatically initialized with the default value of its type
+        // Creates an array with 5 positions
+        // Each position is automatically initialized with 0 (the default value for int)
         int[] newNumbers = new int[5];
 
         // List: interface that defines the behavior of a list
         // ArrayList: implementation of List that can dynamically grow and shrink
-
         List<String> names = new ArrayList<>();
 
         names.add("Henry");
@@ -88,7 +90,7 @@ public class Basics {
         /* ###### 4. Loops ###### */
 
         // Standard for loop
-        for (byte i = 0; i < 10; i++) {
+        for (int i = 0; i < 10; i++) {
             System.out.print(i + " ");
         }
 
@@ -100,7 +102,7 @@ public class Basics {
         }
 
         // Standard while loop
-        byte count = 0;
+        int count = 0;
 
         while (count < 2) {
             System.out.println("Inside the while loop");
@@ -108,6 +110,11 @@ public class Basics {
         }
 
         /* ###### 5. Type Casting ###### */
+
+        // int to long: implicit casting (widening)
+        // No cast needed, because a long can hold any int value
+        int intValue = 10;
+        long longValue = intValue;
 
         // float to byte: explicit casting
         // The fractional part is discarded (truncation, not rounding)
