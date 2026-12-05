@@ -10,6 +10,7 @@ Personal study repository for Java fundamentals and Object-Oriented Programming 
 | [`FourPillarsOop.java`](FourPillarsOop.java) | The four pillars of OOP: encapsulation, abstraction, inheritance and polymorphism |
 | [`Interface.java`](Interface.java) | Interfaces as contracts, implementing an interface, typing variables and parameters by the interface |
 | [`AbstractClass.java`](AbstractClass.java) | Abstract classes: attributes, constructors, abstract and concrete methods, inheritance |
+| [`JavaCollections.java`](JavaCollections.java) | Java Collections Framework: List, Set, Map and Queue |
 
 ## Requirements
 
@@ -24,4 +25,5 @@ java Basics.java
 java FourPillarsOop.java
 java Interface.java
 java AbstractClass.java
+java JavaCollections.java
 ```
